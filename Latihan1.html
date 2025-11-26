@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+	<meta charset="UTF-8">
+	<title>Kira Jumlah dan Purata</title>
+</head>
+<body>
+	<h2>Kira Jumlah dan Purata 3 Nombor</h2>
+	
+	<label>Masukkan nombor pertama:</label>
+	<input type="number" id="a"><br><br> 
+	
+	<label>Masukkan nombor kedua:</label>
+	<input type="number" id="b"><br><br>
+	
+	<label>Masukkan nombor ketiga:</label>
+	<input type="number" id="c"><br><br>
+	
+	<button onclick="kiraPurata()">Kira</button>
+	
+	<h3 id="output"></h3>
+	
+	<script>
+	function kiraPurata() {
+		// Ambil nilai dari input
+		let a = parseFloat(document.getElementById("a").value);
+		let b = parseFloat(document.getElementById("b").value);
+		let c = parseFloat(document.getElementById("c").value);
+
+		// Kira jumlah dan purata
+		let total = a + b + c;
+		let purata = total / 3;
+		
+		// Papar hasil
+		document.getElementById("output").innerHTML =
+			"Jumlah: " + total.toFixed(2) + "<br>Purata: " + purata.toFixed(2);
+	}
+	</script>
+</body>
+</html>
